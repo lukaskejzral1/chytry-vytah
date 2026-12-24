@@ -27,7 +27,9 @@ class Program
             switch (volba)
             {
                 case 1:
-                    Console.WriteLine("Ruční ovládání zatím není hotové. Pokračujte klávesou Enter.");
+                    Simulace.SpustRucni();
+                    Console.WriteLine();
+                    Console.Write("Pro návrat do menu stiskněte Enter.");
                     Console.ReadLine();
                     break;
                 case 0:
